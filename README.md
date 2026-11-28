@@ -68,7 +68,7 @@ Na sua primeira aula de laboratório, executaremos o script de provisionamento a
 No terminal do CloudShell, copie e cole o comando "one-liner" abaixo e pressione `Enter`:
 
 ```bash
-curl -sS https://raw.githubusercontent.com/infobarbosa/opencode-lab-aws/main/launch-lab.sh | bash
+curl -sS https://raw.githubusercontent.com/labzinho/opencode-lab-aws/main/launch-lab.sh | bash
 ```
 
 O script realizará de forma totalmente automatizada:
@@ -76,7 +76,7 @@ O script realizará de forma totalmente automatizada:
 - Criação e configuração do Security Group (`opencode-lab-sg`) liberando as portas `8080` (IDE) e `22` (SSH).
 - Consulta da AMI oficial mais recente do Ubuntu Server 24.04 LTS via SSM.
 - Lançamento de uma nova instância EC2 `lab-opencode-ai-AAAA-MM-DD_HH_MI_SS` (sufixo com a data e hora da execução), `m5.large`, com volume EBS de 30 GB gp3 e perfil IAM educacional.
-- Execução do User Data (instalação do Docker e inicialização do container com a imagem pública `ghcr.io/infobarbosa/opencode-lab-docker-image:latest`).
+- Execução do User Data (instalação do Docker e inicialização do container com a imagem pública `ghcr.io/labzinho/opencode-lab-docker-image:latest`).
 - Monitoramento até a instância estar ativa (`running`), exibindo o IP público de acesso.
 
 ### Passo 3: Acessar a IDE code-server
@@ -204,4 +204,4 @@ O ambiente AWS Academy desliga suas máquinas após 4 horas de uso contínuo, co
 
 Com o seu ambiente pronto e validado, siga diretamente para o laboratório prático dirigido por especificação:
 
-👉 **Acesse o tutorial da aula:** [Data-Pipelines-com-GenAI](https://github.com/infobarbosa/Data-Pipelines-com-GenAI)
+👉 **Acesse o tutorial da aula:** [Data-Pipelines-com-GenAI](https://github.com/labzinho/Data-Pipelines-com-GenAI)
